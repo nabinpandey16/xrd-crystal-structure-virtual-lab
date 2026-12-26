@@ -24,8 +24,10 @@ The test procedure includes Bragg's law, signed multiplicity, spacing, structure
 ## UI and equation checks
 
 - Static markup ID audit: 94 unique IDs; every literal JavaScript DOM lookup resolves to a declared ID. JavaScript syntax checked.
-- Native MathML provides in-page equation rendering; standalone equation source is in `equations.tex`.
-- Local Playwright smoke suite exists, but Chromium executable was missing despite its launcher; the suite did not run locally. Browser confirmation is pending.
+- Live desktop smoke check: default Cu scan showed FCC, 5 peaks, strongest 43.32°, 2,126 points. Crystal viewer rotation and FCC (100) extinction worked; (111) gave d=2.0871 Å and 2θ=43.317°. Guided Cu fit displayed a=3.61492 Å with 5/5 matches. Mg scan displayed a=3.20919 Å, c=5.21039 Å, 12/12 detected peaks matched. Notebook record worked. Blind Silicon challenge hid the identity and model overlay, ranked Silicon first and revealed correctly. Scan CSV, indexed-peak CSV, notebook CSV and Markdown report each produced a completed browser download. No application JavaScript error was observed (browser extension emitted unrelated errors). Desktop screenshots inspected; mobile layout is responsive by design but not separately browser-tested.
+- Default Cu Scherrer estimate from the smoothed peak widths was 49.7 nm against the 60 nm simulated input, showing finite-step/smoothing bias. The exact-width inversion passes but measured-width recovery is not unbiased. This discrepancy is an intended teaching example, not a corrected calibration.
+- Native MathML provides in-page equation rendering; eight math elements observed in the live theory page; standalone equation source is in `equations.tex`.
+- Local Playwright smoke suite exists, but Chromium executable was missing despite its launcher; the suite did not run locally. The deployed site was subsequently tested directly in a live desktop Chrome session.
 - A LaTeX compile was attempted; this environment lacks the pdflatex format file. The TeX source is supplied, compilation remains unverified.
 
 ## Important limitations
