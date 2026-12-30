@@ -61,4 +61,4 @@ This is a kinematic, random-powder, single monochromatic wavelength, monatomic e
 
 ## Acknowledgement
 
-Scientific design and learning objectives: Nabin Pandey's virtual laboratory series. AI-assisted development with ChatGPT and the Nabin Physics Tutor / Scientific Analysis research workflows. The implementation and tests are educational and should be independently reviewed before use in formal laboratory instruction.
+Part of my virtual physics laboratory collection. I used ChatGPT to help with the design, implementation and tests. The implementation and tests are educational and should be independently reviewed before use in formal laboratory instruction.
